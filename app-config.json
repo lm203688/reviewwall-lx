@@ -1,0 +1,47 @@
+{
+  "name": "ReviewWall",
+  "modules": [
+    "db",
+    "reviewwall",
+    "pro"
+  ],
+  "primaryTab": "reviewwall",
+  "modulesCfg": {
+    "db": {
+      "name": "reviewwall",
+      "version": 1,
+      "stores": [
+        {
+          "name": "reviews",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
+          ]
+        },
+        {
+          "name": "walls",
+          "keyPath": "id"
+        },
+        {
+          "name": "themes",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "reviewwall": {
+      "freeEmbedLimit": 20
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "reviewwall",
+  "proPrice": "79",
+  "about": {
+    "name": "ReviewWall",
+    "body": "<p>ReviewWall is a local-first testimonial wall builder. You type or paste real customer testimonials, pick a layout, and get a static embed you host yourself plus shareable card images. All data stays on your device. No accounts, no servers, no telemetry.</p><h3>Testimonial authenticity</h3><p>Testimonials are collected from real customers. Compensated reviews must be disclosed. ReviewWall never scrapes or fetches reviews from social media or anywhere else — every entry is typed or pasted by you.</p><h3>The embed</h3><p>The embed is static HTML that you host yourself (GitHub Pages or any static host). ReviewWall does not run a widget server for you, and there is no monthly embed limit. You can also preview the embed locally with a sandboxed iframe before you host it.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier includes up to 20 testimonials in an embedded wall, card share images, and the core templates. Pro is a one-time payment that unlocks unlimited testimonials, no badge, a custom theme, all theme packs, and bulk export.</p>"
+  }
+}
