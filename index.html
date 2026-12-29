@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ReviewWall — customer testimonial walls you build locally and host yourself. Free tier; Pro is a one-time $79." />
+  <title>ReviewWall — Customer testimonial walls, built locally</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+<body data-theme="light">
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-44.svg" alt="" width="28" height="28" />
+      <div>
+        <h1>ReviewWall</h1>
+        <p class="tagline">Customer testimonial walls, built locally</p>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main id="module-mount"></main>
+
+  <footer>
+    <p class="muted">ReviewWall — customer testimonial walls. Testimonials are collected from real customers; compensated reviews must be disclosed. All data stays on your device.</p>
+  </footer>
+
+  <script>window.PRODUCT_CONFIG = {
+  "name": "ReviewWall",
+  "modules": ["db", "reviewwall", "pro"],
+  "primaryTab": "reviewwall",
+  "modulesCfg": {
+    "db": { "name": "reviewwall", "version": 1, "stores": [ { "name": "reviews", "keyPath": "id", "indexes": [ { "name": "createdAt", "keyPath": "createdAt" } ] }, { "name": "walls", "keyPath": "id" }, { "name": "themes", "keyPath": "id" } ] },
+    "reviewwall": { "freeEmbedLimit": 20 }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "reviewwall",
+  "proPrice": "79",
+  "about": { "name": "ReviewWall", "body": "<p>ReviewWall is a local-first testimonial wall builder. You type or paste real customer testimonials, pick a layout, and get a static embed you host yourself plus shareable card images. All data stays on your device. No accounts, no servers, no telemetry.</p><h3>Testimonial authenticity</h3><p>Testimonials are collected from real customers. Compensated reviews must be disclosed. ReviewWall never scrapes or fetches reviews from social media or anywhere else — every entry is typed or pasted by you.</p><h3>The embed</h3><p>The embed is static HTML that you host yourself (GitHub Pages or any static host). ReviewWall does not run a widget server for you, and there is no monthly embed limit. You can also preview the embed locally with a sandboxed iframe before you host it.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier includes up to 20 testimonials in an embedded wall, card share images, and the core templates. Pro is a one-time payment that unlocks unlimited testimonials, no badge, a custom theme, all theme packs, and bulk export.</p>" }
+};</script>
+  <script type="module" src="js/boot.js"></script>
+</body>
+</html>
