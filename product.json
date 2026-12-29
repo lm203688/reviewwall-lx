@@ -1,0 +1,124 @@
+{
+  "name": "ReviewWall",
+  "shortName": "RevWall",
+  "tagline": "Customer testimonial walls, built locally",
+  "description": "Collect and manage real customer testimonials, then turn them into an embeddable wall of love and shareable card images. Testimonials are collected from real customers; compensated reviews must be disclosed. Local-first: everything stays on your device, and the embed you generate is static HTML you host yourself. No servers, no accounts, no telemetry. Pro is a one-time $79.",
+  "theme": "#0f766e",
+  "category": "Business",
+  "price": 79,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "wall",
+  "free": {
+    "text": "Up to 20 testimonials in an embedded wall, card share images, and the core masonry, grid, and carousel templates",
+    "aiLimit": "20 testimonials embedded"
+  },
+  "pro": {
+    "text": "Unlimited testimonials, no ReviewWall badge, custom theme, all theme packs (5+), and bulk export",
+    "price": "$79 once"
+  },
+  "features": [
+    "Type or paste real customer testimonials — text, rating, name, source, and date",
+    "Turn them into an embeddable wall of love with masonry, grid, or carousel layouts",
+    "Generate a static embed (HTML you host on GitHub Pages or any static host) or an iframe snippet",
+    "Create shareable card and collage images (PNG) in three or more layouts, right in your browser",
+    "Import testimonials in bulk from CSV or JSON and export everything back",
+    "Custom theme and five or more theme packs (Pro)",
+    "No badge and unlimited testimonials (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Input",
+      "value": "Manual entry or paste of real customer testimonials; ReviewWall never scrapes or fetches reviews automatically"
+    },
+    {
+      "label": "Embed",
+      "value": "Static HTML or iframe snippet you host yourself; no ReviewWall server is involved"
+    },
+    {
+      "label": "Disclosure",
+      "value": "Testimonials are collected from real customers; compensated reviews must be disclosed"
+    },
+    {
+      "label": "Price",
+      "value": "$79 one-time (Pro); Free tier with 20 testimonials embedded"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "ReviewWall vs subscription testimonial tools",
+    "headers": [
+      "ReviewWall",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$79 once",
+        "$25+/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "Static embed you host yourself",
+        "Hosted widget with monthly limits"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does ReviewWall collect testimonials automatically?",
+      "a": "No. ReviewWall never scrapes or fetches reviews from social media or anywhere else. Every testimonial is typed or pasted by you, from real customers. Compensated reviews must be disclosed."
+    },
+    {
+      "q": "Where does my embed live?",
+      "a": "ReviewWall generates static HTML that you host yourself — on GitHub Pages, your own site, or any static host. There is no ReviewWall server running your widget, and no monthly embed limit to worry about."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline."
+    },
+    {
+      "q": "What layouts can I use?",
+      "a": "Masonry, grid, and carousel in v1, with a custom theme and five or more theme packs in Pro. All layouts are self-built CSS; no third-party testimonial widget styles are reused."
+    },
+    {
+      "q": "Can I make share images?",
+      "a": "Yes. ReviewWall renders testimonial cards and collages as PNG images in your browser, in three or more layouts, so you can post them where you like."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes — up to 20 testimonials in an embedded wall, card share images, and the core templates. Pro unlocks unlimited testimonials, no badge, custom theme, all theme packs, and bulk export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$79 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + a static embed you host yourself, with no monthly limits.",
+  "keywords": [
+    "testimonial wall",
+    "wall of love",
+    "customer reviews",
+    "social proof",
+    "testimonial builder",
+    "review embed",
+    "rating cards",
+    "local",
+    "offline",
+    "privacy"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "ReviewWall: customer testimonial walls, built locally, $79 once.",
+  "ai": "",
+  "crossLinks": []
+}
